@@ -1,0 +1,18 @@
+# Build output
+target/
+*.class
+
+# IDE
+.classpath
+.project
+.settings/
+*.iml
+.idea/
+
+# OS
+*.log
+.DS_Store
+Thumbs.db
+
+# Maven
+dependency-reduced-pom.xml
